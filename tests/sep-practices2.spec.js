@@ -4,7 +4,7 @@ test.describe("Payment Plans Test Group @sep02", () => {
 
     test.beforeEach(async ({ page }) => {
 
-        const code = Buffer.from(`${process.env.SEP_USERNAME}:${process.env.SEP_PASSWORD}`).toString("base64");
+        const code = Buffer.from(`${process.env.SEP_QA_USERNAME}:${process.env.SEP_QA_PASSWORD}`).toString("base64");
         await page.setExtraHTTPHeaders({'Authorization': `Basic ${code}`});
         await page.goto(process.env.SEP_QA_URL);
 
